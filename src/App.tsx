@@ -17,7 +17,7 @@ function App() {
     <ToastContainer />
     
     <Routes>
-      <Route path='/home' element={<HomePage />} />
+      <Route path='/' element={<HomePage />} />
       <Route path="/wolfgng" element={<Home />} />
       <Route path="/post" element={<PostForm />} />
       <Route path="/andime" element={<Admin />} />
@@ -25,7 +25,7 @@ function App() {
       <Route path="/catalogue" element={<Catalogue />} />
       <Route path="/refund" element={<RefundPolicy />} />
       <Route path="/terms" element={<TermsAndConditions />} /> 
-      <Route path="/" element={<ComingSoon />} /> 
+      <Route path="/home" element={<ComingSoon />} /> 
     </Routes>
     </>
   )

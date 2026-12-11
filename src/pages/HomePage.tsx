@@ -1,20 +1,14 @@
 import wolf from "../../public/assets/wolf.png"
 import ShinyText from "../components/ShinyText";
 import { motion } from "framer-motion";
-//import ScrollReveal from "../components/ScrollReveal";
-//import ScrollFloat from "../components/ScrollFloat";
-//import RotatingText from "../components/RotatingText";
 import CardNav from "../components/CardNav";
 import logo from "../../public/assets/wolff.png"
-//import Shuffle from "../components/Shuffle";
-//import FlowingMenu from "../components/FlowingMenu";
 import CircularText from "../components/CircularText";
 import ScrollStack, { ScrollStackItem } from "../components/ScrollStack";
 import bra from "../../public/assets/wolff.png"
 import sub from "../../public/assets/pack.png"
 import { Link, useNavigate } from "react-router-dom";
 import { FaInstagram, FaTiktok, FaWhatsapp } from "react-icons/fa";
-//import Masonry from "../components/Masonry";
 import { useState } from "react";
 import { DATABASE_ID, databases, ID, WAITLIST_COLLECTION_ID } from "../components/lib/appwrite";
 import { toast } from "react-toastify";
